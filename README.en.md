@@ -146,11 +146,9 @@ I intend to specialize in artificial intelligence in the future, though I have n
 
 ## ✨ Beyond Code
 
-Outside of work, I enjoy art, cinema, music, and video games. I am also interested in languages and the opportunity to broaden my perspective by learning about different disciplines.
+Outside of work, I enjoy art, cinema, music, and video games. My curiosity goes beyond technology: I enjoy discovering new ideas, perspectives, and ways of understanding the world.
 
-My curiosity goes beyond technology: I enjoy discovering new ideas, perspectives, and ways of understanding the world.
-
-🎨 Art · 🎬 Cinema · 🎵 Music · 🎮 Video Games · 🌐 Languages
+🎨 Art · 🎬 Cinema · 🎵 Music · 🎮 Video Games
 
 ---
 

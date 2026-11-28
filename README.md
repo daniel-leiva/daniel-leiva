@@ -146,11 +146,9 @@ Tengo la intención de especializarme en inteligencia artificial, aunque todaví
 
 ## ✨ Más allá del código
 
-Fuera del ámbito profesional, disfruto del arte, el cine, la música y los videojuegos. También me interesan los idiomas y la posibilidad de ampliar mi perspectiva mediante el aprendizaje de diferentes disciplinas.
+Fuera del ámbito profesional, disfruto del arte, el cine, la música y los videojuegos. Mi curiosidad va más allá de la tecnología: disfruto descubrir nuevas ideas, perspectivas y formas de entender el mundo.
 
-Mi curiosidad va más allá de la tecnología: disfruto descubrir nuevas ideas, perspectivas y formas de entender el mundo.
-
-🎨 Arte · 🎬 Cine · 🎵 Música · 🎮 Videojuegos · 🌐 Idiomas
+🎨 Arte · 🎬 Cine · 🎵 Música · 🎮 Videojuegos
 
 ---
 
