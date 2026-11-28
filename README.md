@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><strong>🇪🇸 Español</strong> &nbsp;|&nbsp; <a href="README.en.md">🇺🇸 English</a></p>
+<p><strong>🇬🇹 Español</strong> &nbsp;|&nbsp; <a href="README.en.md">🇺🇸 English</a></p>
 
 # Daniel Alejandro Arita Leiva
 
