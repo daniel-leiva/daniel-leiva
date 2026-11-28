@@ -134,7 +134,7 @@ Aplicación móvil para organizar colecciones Pokémon y aplicar estructuras de 
 
 ## 🌱 Áreas de interés y crecimiento profesional
 
-Tengo la intención de especializarme en inteligencia artificial, aunque todavía no he iniciado una formación especializada formal en esta disciplina. Mi objetivo es continuar desarrollando mis capacidades como ingeniero de software, asumir nuevos desafíos técnicos y acceder a oportunidades que favorezcan el aprendizaje y el crecimiento profesional, con especial interés en las siguientes áreas:
+Aspiro a profundizar y especializarme progresivamente en inteligencia artificial y arquitectura de software, asumiendo nuevos desafíos técnicos y oportunidades que impulsen mi crecimiento como ingeniero de software, con especial interés en las siguientes áreas:
 
 - Inteligencia artificial.
 - Machine Learning y Deep Learning.

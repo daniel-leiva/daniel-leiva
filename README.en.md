@@ -134,7 +134,7 @@ A mobile app to organize Pokémon collections and apply data structures (stacks,
 
 ## 🌱 Areas of Interest & Professional Growth
 
-I intend to specialize in artificial intelligence in the future, though I have not yet begun formal specialized training in this field. My goal is to keep developing my skills as a software engineer, take on new technical challenges, and pursue opportunities that foster continuous learning and professional growth, with particular interest in:
+I aim to progressively deepen and specialize my skills in artificial intelligence and software architecture, taking on new technical challenges and opportunities that support my growth as a software engineer, with particular interest in:
 
 - Artificial Intelligence.
 - Machine Learning & Deep Learning.
