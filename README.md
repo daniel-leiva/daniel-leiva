@@ -1,10 +1,12 @@
 <div align="center">
 
+<p><strong>🇪🇸 Español</strong> &nbsp;|&nbsp; <a href="README.en.md">🇺🇸 English</a></p>
+
 # Daniel Alejandro Arita Leiva
 
 ### Desarrollador de Software Full Stack
 
-**Ingeniería en Sistemas · Inteligencia Artificial · Arquitectura de Software**
+**Ingeniería en Sistemas · Tecnología · Aprendizaje continuo**
 
 <p>
   <a href="https://www.linkedin.com/in/daniel-alejandro-leiva" target="_blank" rel="noopener noreferrer">
@@ -19,17 +21,34 @@
 
 ---
 
-## Sobre mí
+## 💻 Sobre mí
 
-Soy desarrollador de software y estudiante de **Ingeniería en Sistemas de Información y Ciencias de la Computación** en la **Universidad Mariano Gálvez de Guatemala**.
+Soy desarrollador de software Full Stack y estudiante de **Ingeniería en Sistemas de Información y Ciencias de la Computación** en la **Universidad Mariano Gálvez de Guatemala**.
 
-Tengo experiencia en el desarrollo de aplicaciones web, integración de servicios, automatización de procesos y gestión de bases de datos relacionales, orientada a la resolución de necesidades reales mediante soluciones tecnológicas.
+Mi experiencia profesional se centra en el desarrollo de aplicaciones empresariales, la integración de servicios, la gestión de bases de datos y la automatización de procesos, con un enfoque analítico hacia la resolución de problemas.
 
-Actualmente, estoy enfocando mi formación en inteligencia artificial, arquitectura de software y desarrollo de aplicaciones inteligentes, con especial interés en los modelos de lenguaje y los agentes de IA.
+Me considero una persona curiosa, analítica y autodidacta. Disfruto explorar nuevas tecnologías, comprender cómo funcionan las cosas y descubrir diferentes maneras de resolver un mismo problema. Cuando algo despierta mi interés, disfruto profundizar en ello y transformar lo aprendido en soluciones prácticas.
+
+Una de las cosas que más me apasionan de la tecnología es su constante evolución. Siempre existe algo nuevo por descubrir, aprender o mejorar, lo que convierte el aprendizaje continuo en una parte fundamental de mi desarrollo personal y profesional.
+
+Mi objetivo es continuar creciendo como desarrollador de software, afrontar nuevos desafíos técnicos y orientar progresivamente mi formación hacia la inteligencia artificial y la arquitectura de software.
 
 ---
 
-## Stack tecnológico
+## 🎯 Fortalezas profesionales
+
+- **Desarrollo Full Stack:** desarrollo e integración de aplicaciones web.
+- **Desarrollo Backend:** lógica de negocio, APIs y servicios.
+- **Desarrollo Frontend:** interfaces e integración con servicios.
+- **Bases de datos:** modelado, consultas y gestión de información.
+- **Análisis y resolución de problemas:** comprensión de requerimientos y búsqueda de soluciones técnicas.
+- **Automatización de procesos:** optimización y automatización de tareas y procesos.
+
+---
+
+## 🛠️ Stack tecnológico
+
+Tecnologías y herramientas con las que he trabajado a lo largo de mi experiencia profesional, formación académica y proyectos:
 
 ### Lenguajes de programación
 
@@ -67,7 +86,7 @@ Actualmente, estoy enfocando mi formación en inteligencia artificial, arquitect
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
-### Herramientas y entornos
+### Herramientas y entornos de desarrollo
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -86,11 +105,11 @@ Actualmente, estoy enfocando mi formación en inteligencia artificial, arquitect
 
 ---
 
-## Proyectos destacados
+## 🚀 Proyectos destacados
 
 ### 1. [AgroAsistente GT](https://github.com/daniel-leiva/agroasistente-gt)
 
-Plataforma web responsiva (*mobile-first*) con inteligencia artificial multimodal orientada al sector agrícola en Guatemala. Permite realizar consultas por texto, voz (transcripción en segundo plano y síntesis de voz bajo demanda) e imágenes de cultivos, entregando diagnósticos estructurados de orientación inicial.
+Plataforma web responsiva (*mobile-first*) orientada al sector agrícola en Guatemala, en la que exploré la integración de capacidades de inteligencia artificial multimodal mediante consultas por texto, voz (transcripción en segundo plano y síntesis de voz bajo demanda) e imágenes de cultivos para entregar diagnósticos estructurados de orientación inicial.
 
 - **Tecnologías principales:** Laravel, Vue 3, Inertia.js, TypeScript, Tailwind CSS, PostgreSQL y Google Gemini API.
 - **Autoría:** Desarrollo completo en solitario.
@@ -109,23 +128,33 @@ Aplicación móvil para organizar colecciones Pokémon y aplicar estructuras de 
 - **Tecnologías principales:** Flutter, Dart, Firebase Authentication y PokéAPI.
 - **Autoría:** Proyecto académico colaborativo desarrollado en equipo, con participación enfocada en el módulo de árbol evolutivo, ajustes visuales, identidad y autenticación.
 
-> Explora el resto de mis proyectos y prácticas en el [catálogo completo de repositorios](https://github.com/daniel-leiva?tab=repositories).
+> Explora mis 24 proyectos públicos en el [catálogo completo de repositorios](https://github.com/daniel-leiva?tab=repositories).
 
 ---
 
-## Áreas de interés y formación continua
+## 🌱 Áreas de interés y crecimiento profesional
 
-Actualmente oriento mi aprendizaje y exploración técnica hacia las siguientes áreas:
+Tengo la intención de especializarme en inteligencia artificial, aunque todavía no he iniciado una formación especializada formal en esta disciplina. Mi objetivo es continuar desarrollando mis capacidades como ingeniero de software, asumir nuevos desafíos técnicos y acceder a oportunidades que favorezcan el aprendizaje y el crecimiento profesional, con especial interés en las siguientes áreas:
 
-- Inteligencia artificial y Machine Learning.
-- Modelos de lenguaje (LLM) y agentes de IA.
-- RAG y sistemas inteligentes de recuperación de información.
+- Inteligencia artificial.
+- Machine Learning y Deep Learning.
+- Modelos de lenguaje (LLM) y RAG.
+- Agentes de inteligencia artificial.
 - Arquitectura e ingeniería de software.
-- Automatización e integración de sistemas.
 
 ---
 
-## Contacto profesional
+## ✨ Más allá del código
+
+Fuera del ámbito profesional, disfruto del arte, el cine, la música y los videojuegos. También me interesan los idiomas y la posibilidad de ampliar mi perspectiva mediante el aprendizaje de diferentes disciplinas.
+
+Mi curiosidad va más allá de la tecnología: disfruto descubrir nuevas ideas, perspectivas y formas de entender el mundo.
+
+🎨 Arte · 🎬 Cine · 🎵 Música · 🎮 Videojuegos · 🌐 Idiomas
+
+---
+
+## 📫 Contacto profesional
 
 - **LinkedIn:** [linkedin.com/in/daniel-alejandro-leiva](https://www.linkedin.com/in/daniel-alejandro-leiva)
 - **Ubicación:** Guatemala
